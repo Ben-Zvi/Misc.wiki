@@ -45,7 +45,7 @@ Checking in a single commit: DRILL-6071 = PR#1091 . From the PR's web page get t
 * If batch committing, jump back to **Fetch** to handle the next Pull Request. Else continue.
 * Push the new branch into the origin: `git push origin MERGE-180130-01`
 * Get the branch's new SHA (e.g. `git log | head`) - <br> `commit 039530a4195ba8fa4532b9ca92980206fa66c181`
-* Use that SHA to run the Jenkins tests. May take up to an hour or two. Ignore random failures.
+* (Currently only doable from inside MapR) Use that SHA to run the Jenkins tests. May take up to an hour or two. Ignore random failures.
 * If there are failures, either fix them or ask the PR's user for help.
 * If the tests passed - rebase your master and push to apache (i.e., upstream):
   - `git checkout master`
